@@ -136,10 +136,10 @@ button { font: inherit; cursor: pointer; }
   color: var(--white); opacity: 0; transform: translateY(14px);
 }
 .greet-title {
-  margin: 6px 0 10px; font-size: clamp(3.4rem, 15vw, 9.5rem); line-height: 1;
+  margin: 6px 0 10px; font-size: clamp(2.2rem, 8vw, 4.5rem); line-height: 1;
   color: var(--yellow);
   text-shadow: 5px 5px 0 var(--red), 10px 10px 0 var(--blue), 0 20px 40px rgba(0,0,0,.5);
-  display: flex; justify-content: center; flex-wrap: wrap;
+  display: flex; justify-content: center; flex-wrap: nowrap;
 }
 .greet-title .ch {
   display: inline-block; opacity: 0; transform: translateY(60px) rotate(-8deg);
