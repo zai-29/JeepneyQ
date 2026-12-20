@@ -122,7 +122,7 @@ It prints the time in milliseconds of AddUnit, ComputeETA, DisplayLine, RemoveUn
 ## Video Presentation and Documentation
 
 - **Video presentation:** [insert link]
-- **Final project documentation:** [insert file name or link, for example JeepneyQ_DSA_Final_Report.pdf]
+- **Final project documentation:** [https://docs.google.com/document/d/1uUSNoGpSXmfTks3ZdXQL7TeGyTE-ezpJfQDr60nYt6U/edit?usp=sharing]
 
 ## Credits
 
