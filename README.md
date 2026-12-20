@@ -121,7 +121,7 @@ It prints the time in milliseconds of AddUnit, ComputeETA, DisplayLine, RemoveUn
 
 ## Video Presentation and Documentation
 
-- **Video presentation:** [insert link]
+- **Video presentation:** [(https://drive.google.com/file/d/1-2CebODidGIXhXTkU9HO0Ps_8B3gNiyt/view?usp=drivesdk)]
 - **Final project documentation:** [https://docs.google.com/document/d/1uUSNoGpSXmfTks3ZdXQL7TeGyTE-ezpJfQDr60nYt6U/edit?usp=sharing]
 
 ## Credits
